@@ -1,0 +1,11 @@
+# Windows "Zone.Identifier" metadata streams that leak in when downloading
+# files on Windows and then opening the folder via WSL.
+*Zone.Identifier
+*Zone.Identifier:*
+*:Zone.Identifier
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
