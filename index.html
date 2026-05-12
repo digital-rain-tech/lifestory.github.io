@@ -4,12 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LifeStory</title>
+    <meta name="description" content="LifeStory — an app about remembrance and introspection. A living family knowledgebase across generations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&family=Courier+Prime:wght@400;700&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="watermark" aria-hidden="true">故</div>
     <main class="letter">
-        <h1 class="app-name">Welcome to LifeStory</h1>
-        <p class="salutation">Dear Visitor,</p>
+        <p class="kicker">「人生故事」 &nbsp;·&nbsp; A Letter</p>
+        <h1 class="app-name">Life<em>Story</em></h1>
+        <hr class="rule" aria-hidden="true">
+
+        <p class="salutation"><span class="quote" aria-hidden="true">「</span>Dear Visitor,</p>
+
         <p>
             My Dad's passing brought on stories from my Aunts and Uncles,
             about how they played and lived when they were young —
@@ -21,6 +30,7 @@
             Dad rarely talked about his life,
             and I think this is common for many families.
         </p>
+
         <p>
             LifeStory is an app about remembrance and introspection.
             Older generations can share stories and hear greetings from the young.
@@ -34,11 +44,14 @@
             that can help families and friends maintain a lasting archive for the future.
             Those interested in more details can email me below.
         </p>
+
         <p class="signoff">Sincerely,</p>
         <p class="contact"><a href="mailto:aug@digitalrain.studio">aug@digitalrain.studio</a></p>
-        <p class="postscript">
-            P.S. If you think you can help bring this to life, please reach out — I'd be glad to share more.
-        </p>
+
+        <aside class="postscript">
+            <span class="ps-label">P.S.</span>
+            <p>If you think you can help bring this to life, please reach out — I'd be glad to share more.</p>
+        </aside>
     </main>
 </body>
 </html>
