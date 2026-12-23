@@ -2,7 +2,7 @@
 
 A landing letter for **LifeStory** — an app about remembrance and introspection, intended as a living family knowledgebase across generations.
 
-Live at **[lifestory.day](https://lifestory.day)** and **[lifestory.social](https://lifestory.social)**.
+This page is published at <https://digital-rain-tech.github.io/lifestory.github.io/>. The live site, [lifestory.day](https://lifestory.day), is served from a different repo (see [Deploy](#deploy)).
 
 If you'd like to help bring this to life, the letter has an email at the bottom.
 
@@ -22,13 +22,13 @@ Webfonts (Cormorant Garamond, DM Sans, Courier Prime, Noto Serif SC) load from G
 
 ## Editing
 
-Edit `index.html` or `styles.css`. Save. That's the deploy — the folder is the docroot.
+Edit `index.html` or `styles.css`, then open `index.html` in a browser to check the result.
 
 ## Deploy
 
-The folder is served by nginx via a symlink in the host's `/var/www/html/`. Two HTTPS domains (`lifestory.day`, `lifestory.social`) point at the same files. Certs are managed by Certbot. No CI, no Jekyll, no Pages.
+GitHub Pages serves the root of `main`. A push to `main` publishes only to <https://digital-rain-tech.github.io/lifestory.github.io/>.
 
-`git push` here is for backup and history on GitHub — it does not affect the live site.
+The live site, `lifestory.day`, is served by Vercel from the `digital-rain-tech/lifestory-project` repo. A push here does not change it.
 
 ## License
 
